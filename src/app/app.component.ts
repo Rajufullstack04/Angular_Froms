@@ -9,8 +9,4 @@ import { NgForm } from '@angular/forms';
 export class AppComponent {
   title = 'Angular_Froms';
 
-  btnClick(registrationForm:NgForm){
-      console.log(registrationForm);
-  }
-
 }
